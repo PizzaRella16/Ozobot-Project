@@ -1,0 +1,1 @@
+The video demonstrate my project (first) and a colleague's project (second). In my project, I taped a pen to the Ozobot, and programmed it to write "Ozobot" on a piece of paper. The code can be seen in the photo.
